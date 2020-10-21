@@ -7,7 +7,9 @@
 ⋅⋅* Skaven
 1. Bretonia
 2. Hombres Lagarto
-1.   And another item.
+1. Reyes Funerarios
+1. La Costa del Vampiro
+1. 
 
 ⋅⋅⋅You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
 
