@@ -6,8 +6,8 @@
 2. Elfos Oscuros
 ⋅⋅* Skaven
 1. Bretonia
-⋅⋅* Hombres Lagarto
-4. And another item.
+2. Hombres Lagarto
+*  And another item.
 
 ⋅⋅⋅You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
 
