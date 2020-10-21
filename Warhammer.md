@@ -1,11 +1,12 @@
 # Este es un mundo azotado por las más viles de las criaturas. Aun así, un bastión de esperanza reside dentro de este: El Imperio
 ![Karl Franz, Emperador del Imperio](https://i.pinimg.com/736x/53/fe/16/53fe1606b79af35ea75d9d3264ecf7f8.jpg)
 
-1. First ordered list item
-2. Another item
-⋅⋅* Unordered sub-list. 
-1. Actual numbers don't matter, just that it's a number
-⋅⋅1. Ordered sub-list
+* Top facciones de Mejor a Peor
+1. Altos Elfos
+2. Elfos Oscuros
+⋅⋅* Skaven
+1. Bretonia
+⋅⋅1. Hombres Lagarto
 4. And another item.
 
 ⋅⋅⋅You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
@@ -14,7 +15,7 @@
 ⋅⋅⋅Note that this line is separate, but within the same paragraph.⋅⋅
 ⋅⋅⋅(This is contrary to the typical GFM line break behaviour, where trailing spaces are not required.)
 
-* Top facciones de mejor a Peor
+
 - Or minuses
 + Or pluses
 
