@@ -4,7 +4,7 @@
 * Top facciones Total War Warhammer II de Mejor a Peor
 1. Altos Elfos
 2. Elfos Oscuros
-⋅⋅* Los Skaven
+1. Los Skaven
 1. Bretonia
 2. Hombres Lagarto
 1. Reyes Funerarios
